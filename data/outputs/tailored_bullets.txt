@@ -1,0 +1,39 @@
+Here are the rewritten resume bullet points, tailored for a Data Engineer role, using only the provided candidate information and adhering to all strict rules:
+
+---
+
+**Projects**
+
+**Weather Application | HTML, CSS, JavaScript, REST API**
+*   Developed a real-time weather application, integrating external REST APIs to fetch and process live weather data.
+*   Implemented dynamic UI updates for efficient display of temperature, location, and weather conditions, demonstrating data handling and presentation.
+*   Designed location-based search functionality and responsive design, ensuring cross-device compatibility and user accessibility.
+*   Optimized application performance through efficient data rendering, enhancing user experience.
+
+**Tic Tac Toe Game | HTML, CSS, JavaScript**
+*   Built an interactive browser-based game, implementing complex win, draw, and turn-based logic using JavaScript.
+*   Managed game state and event handling to ensure seamless gameplay and robust application functionality.
+*   Designed a responsive and user-friendly interface, enhancing user engagement and accessibility.
+
+**Quiz Application (Dynamic) | HTML, CSS, JavaScript**
+*   Developed a dynamic quiz application, supporting multiple questions and real-time score calculation, demonstrating efficient data processing.
+*   Implemented timer-based question handling and progress tracking, managing application state and user data flow.
+*   Designed an interactive UI with robust question navigation and result display, ensuring a clear user experience.
+*   Utilized local storage for persistent user score data, improving user engagement and data retention.
+
+---
+
+**Relevant Coursework**
+*   Data Structures (Foundational for efficient algorithms and data management)
+*   Database Management (Directly relevant to data storage, retrieval, and organization)
+*   OOPs (JAVA) (Essential for developing robust, modular, and scalable software solutions)
+*   Artificial Intelligence (Provides understanding of data analysis and intelligent system design principles)
+*   Operating System (Offers insights into system performance, resource management, and process optimization)
+*   Web Development (Contextualizes data consumption and API interaction in application development)
+
+---
+
+**Achievements & Certifications**
+*   GenAI Powered Data Analytics Job Simulation — Forage (Demonstrates practical engagement with AI and data analytics concepts)
+*   Technology Job Simulation — Deloitte (Forage) (Showcases problem-solving and collaboration skills in a professional tech environment)
+*   Web Development Fundamentals — IBM SkillsBuild (Establishes foundational knowledge in web technologies)

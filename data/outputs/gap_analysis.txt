@@ -1,0 +1,34 @@
+Here's an analysis of Aman Mohanty's resume against the Data Engineer job requirements:
+
+---
+
+**1. Skills FROM THE RESUME that match the job requirements:**
+
+*   **Location:** Bhubaneswar, Odisha (Matches job location)
+*   **Education:** B.Tech in Computer Science and Information Technology (Relevant field of study, though still pursuing).
+*   **Coursework:** "Database Management" (A general match to the job's requirement for "Strong understanding of data modeling and database design principles" and "Knowledge of data warehousing concepts and technologies," but lacks specific practical experience).
+*   **Developer Tools:** Git, GitHub (General version control tools, useful in any development role).
+*   **Certifications:** "GenAI Powered Data Analytics Job Simulation — Forage" (Indicates an interest in data-related fields, but not a direct skill match for Data Engineering tools/technologies).
+
+**2. Skills REQUIRED BY THE JOB that are MISSING from the resume:**
+
+*   **Minimum 3 Year(s) Of Experience:** The candidate is an undergraduate student (expected graduation 2027) and does not have professional experience.
+*   **Proficiency in PySpark (Must-have skill):** Not mentioned anywhere in the resume.
+*   **Data pipelines:** No mention of experience in designing, developing, or maintaining data pipelines.
+*   **ETL tools and processes:** No mention of experience with ETL.
+*   **Data quality:** No mention of experience ensuring data quality.
+*   **Strong understanding of data modeling and database design principles:** While "Database Management" is listed as coursework, no practical experience or explicit skill is demonstrated.
+*   **Familiarity with cloud platforms such as AWS or Azure:** Not mentioned anywhere.
+*   **Knowledge of data warehousing concepts and technologies:** No explicit mention or project experience related to data warehousing.
+
+**3. Estimated Match Score:**
+
+**5%**
+
+The candidate is an undergraduate student with no professional experience, and the resume lacks all the core "must-have" and "professional & technical" skills explicitly required for this Data Engineer role, particularly PySpark and 3 years of experience. The current resume focuses heavily on frontend web development and Java OOP, which are not the primary requirements for this position.
+
+**4. 3 Short Recommendations to improve the resume:**
+
+1.  **Target appropriate roles:** This resume is for an undergraduate student. It should be used to apply for internships or entry-level positions, not mid-senior level roles requiring 3+ years of experience.
+2.  **Acquire and demonstrate Data Engineering skills:** To be considered for Data Engineer roles, the candidate needs to learn and showcase proficiency in PySpark, Python, SQL, ETL processes, data warehousing, and cloud platforms (AWS/Azure) through dedicated projects and coursework.
+3.  **Develop Data Engineering projects:** Replace or supplement current frontend projects with projects that involve data ingestion, transformation, storage, and analysis using relevant Data Engineering tools and technologies (e.g., building a data pipeline, working with large datasets, using Spark/PySpark).

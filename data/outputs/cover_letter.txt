@@ -1,0 +1,10 @@
+Dear [Hiring Manager Name],
+
+I am writing to express my enthusiastic interest in the Data Engineer position at Accenture in India. As a Computer Science undergraduate with a strong academic record and a passion for building robust and scalable applications, I am eager to contribute my foundational skills and learn within a dynamic environment like Accenture. My coursework in Data Structures and Database Management, combined with practical project experience, has prepared me to tackle complex technical challenges and adapt to new technologies.
+
+My resume highlights my proficiency in **Object-Oriented Programming (OOP) in Java** and my proven **problem-solving abilities**, demonstrated through developing interactive web applications like the Weather Application, which involved **REST API integration** and dynamic data handling. While my direct experience is primarily in web development, my participation in the GenAI Powered Data Analytics Job Simulation and my strong interest in software engineering underscore my readiness to delve into data engineering challenges. I am a quick learner, committed to mastering new technologies like PySpark, and confident in my ability to become a valuable contributor to your team.
+
+I am particularly drawn to Accenture's reputation for innovation and its commitment to developing talent. I am confident that my analytical mindset, collaborative spirit, and dedication to continuous learning align well with the responsibilities of this role, including active participation in team discussions and contributing to solutions. Thank you for considering my application. I look forward to the opportunity to discuss how I can contribute to Accenture.
+
+Sincerely,
+Aman Mohanty
